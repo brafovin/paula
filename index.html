@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FELIX MERCH – Offizieller Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Space+Grotesk:wght@700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">FELIX<span class="logo-accent">MERCH</span></span>
+      </div>
+      <nav class="nav">
+        <a href="#produkte">Produkte</a>
+        <a href="#bestseller">Bestseller</a>
+        <a href="#ueber-felix">Über Felix</a>
+      </nav>
+      <button class="cart-btn" id="cartBtn">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ NEU 2024 KOLLEKTION</div>
+      <h1 class="hero-title">Das ultimative<br /><span class="hero-title-accent">Felix Merch</span></h1>
+      <p class="hero-subtitle">Sei dabei. Trag Felix. Leb den Vibe.</p>
+      <div class="hero-buttons">
+        <a href="#produkte" class="btn btn-primary">Jetzt shoppen</a>
+        <a href="#bestseller" class="btn btn-ghost">Bestseller ansehen</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">50K+</span><span class="stat-label">Bestellungen</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Fanliebe</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">⭐ 4.9</span><span class="stat-label">Bewertung</span></div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="hero-blob"></div>
+      <div class="hero-shirt">
+        <div class="shirt-preview">
+          <div class="shirt-body">
+            <div class="shirt-logo">⚡ FELIX</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BESTSELLER BANNER -->
+  <section class="ticker-wrap">
+    <div class="ticker">
+      <span>⚡ FELIX MERCH &nbsp;·&nbsp; </span>
+      <span>KOSTENLOSER VERSAND AB 50€ &nbsp;·&nbsp; </span>
+      <span>NEUE KOLLEKTION 2024 &nbsp;·&nbsp; </span>
+      <span>OFFIZIELLER SHOP &nbsp;·&nbsp; </span>
+      <span>⚡ FELIX MERCH &nbsp;·&nbsp; </span>
+      <span>KOSTENLOSER VERSAND AB 50€ &nbsp;·&nbsp; </span>
+      <span>NEUE KOLLEKTION 2024 &nbsp;·&nbsp; </span>
+      <span>OFFIZIELLER SHOP &nbsp;·&nbsp; </span>
+      <span>⚡ FELIX MERCH &nbsp;·&nbsp; </span>
+      <span>KOSTENLOSER VERSAND AB 50€ &nbsp;·&nbsp; </span>
+    </div>
+  </section>
+
+  <!-- KATEGORIE-FILTER -->
+  <section class="produkte-section" id="produkte">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Alle Produkte</h2>
+        <p class="section-sub">Exklusives Merch direkt von Felix</p>
+      </div>
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-tab active" data-filter="alle">Alle</button>
+        <button class="filter-tab" data-filter="klamotten">Klamotten</button>
+        <button class="filter-tab" data-filter="accessoires">Accessoires</button>
+        <button class="filter-tab" data-filter="lifestyle">Lifestyle</button>
+      </div>
+
+      <!-- PRODUKTGITTER -->
+      <div class="produkt-grid" id="produktGrid">
+        <!-- Produkte werden per JS eingefügt -->
+      </div>
+    </div>
+  </section>
+
+  <!-- BESTSELLER SECTION -->
+  <section class="bestseller-section" id="bestseller">
+    <div class="container">
+      <div class="bestseller-banner">
+        <div class="bestseller-text">
+          <div class="bestseller-badge">🔥 #1 BESTSELLER</div>
+          <h2>Das Classic Felix Hoodie</h2>
+          <p>Das meistgekaufte Stück aus der Kollektion. Premium-Qualität, maximaler Comfort, voller Felix-Vibe.</p>
+          <ul class="feature-list">
+            <li>✅ 400g Premium Fleece</li>
+            <li>✅ Oversized Fit</li>
+            <li>✅ Unisex – für alle Größen</li>
+            <li>✅ Limitierte Auflage</li>
+          </ul>
+          <button class="btn btn-primary" onclick="addToCartById(2)">In den Warenkorb – 59,99 €</button>
+        </div>
+        <div class="bestseller-img">
+          <div class="hoodie-preview">
+            <div class="hoodie-body">
+              <div class="hoodie-pocket">⚡</div>
+              <div class="hoodie-text">FELIX</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÜBER FELIX -->
+  <section class="ueber-section" id="ueber-felix">
+    <div class="container">
+      <div class="ueber-grid">
+        <div class="ueber-avatar">
+          <div class="avatar-ring">
+            <div class="avatar-inner">F</div>
+          </div>
+          <div class="avatar-glow"></div>
+        </div>
+        <div class="ueber-text">
+          <div class="section-badge">Wer ist Felix?</div>
+          <h2>Der echte Deal</h2>
+          <p>Felix ist mehr als ein Creator – er ist eine Bewegung. Sein Merch steht für Authentizität, Humor und Style. Jedes Stück wurde mit Leidenschaft designed und trägt den echten Felix-Spirit.</p>
+          <p>Von der Straße in dein Herz – dieses Merch ist für alle, die wissen, was wirklich zählt.</p>
+          <div class="ueber-stats">
+            <div class="u-stat"><span>1M+</span> Follower</div>
+            <div class="u-stat"><span>200+</span> Videos</div>
+            <div class="u-stat"><span>5★</span> Merch-Rating</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEWERTUNGEN -->
+  <section class="reviews-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Was Fans sagen</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Das Hoodie ist absolut geil! Trage es jeden Tag. Felix hat wirklich verstanden, was die Community will."</p>
+          <div class="reviewer">— Max K., Berlin</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Super schnelle Lieferung und die Qualität ist top. Das T-Shirt fühlt sich so weich an. 100% Empfehlung!"</p>
+          <div class="reviewer">— Lisa M., München</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Hab schon 3 Sachen bestellt und bin jedes Mal begeistert. Der Tote Bag ist mein täglicher Begleiter!"</p>
+          <div class="reviewer">— Jonas P., Hamburg</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo"><span class="logo-icon">⚡</span><span class="logo-text">FELIX<span class="logo-accent">MERCH</span></span></div>
+          <p>Offizieller Merch-Shop.<br />Für echte Felix-Fans.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Shop</h4>
+          <a href="#produkte">Alle Produkte</a>
+          <a href="#bestseller">Bestseller</a>
+          <a href="#">Neue Arrivals</a>
+        </div>
+        <div class="footer-links">
+          <h4>Info</h4>
+          <a href="#">Versand & Rückgabe</a>
+          <a href="#">Größenguide</a>
+          <a href="#">FAQ</a>
+        </div>
+        <div class="footer-links">
+          <h4>Folg Felix</h4>
+          <a href="#">📱 Instagram</a>
+          <a href="#">🎥 YouTube</a>
+          <a href="#">🎵 TikTok</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Felix Merch. Alle Rechte vorbehalten.</p>
+        <p>Datenschutz · Impressum · AGB</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WARENKORB OVERLAY -->
+  <div class="cart-overlay" id="cartOverlay">
+    <div class="cart-panel" id="cartPanel">
+      <div class="cart-header">
+        <h3>Warenkorb</h3>
+        <button class="cart-close" id="cartClose">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <div class="cart-empty">
+          <span>🛒</span>
+          <p>Dein Warenkorb ist leer</p>
+        </div>
+      </div>
+      <div class="cart-footer" id="cartFooter" style="display:none">
+        <div class="cart-total">
+          <span>Gesamt:</span>
+          <span id="cartTotal">0,00 €</span>
+        </div>
+        <div class="cart-shipping">✅ Kostenloser Versand ab 50 €</div>
+        <button class="btn btn-primary btn-full">Zur Kasse →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
