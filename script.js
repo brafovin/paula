@@ -4,99 +4,147 @@
 const produkte = [
   {
     id: 1,
-    name: 'Felix Classic T-Shirt',
+    name: 'GTA VI Lucia T-Shirt',
     kategorie: 'klamotten',
-    preis: 29.99,
-    altPreis: 39.99,
+    preis: 34.99,
+    altPreis: 44.99,
     emoji: '👕',
-    bg: 'bg-lila',
-    beschreibung: '100% Bio-Baumwolle, unisex, lockerer Fit – der Allrounder für alle.',
+    bg: 'bg-pink',
+    beschreibung: '100% Bio-Baumwolle, oversized Fit – mit ikonischem Lucia-Artwork auf der Front.',
     badge: 'NEU',
     badgeTyp: 'neu',
   },
   {
     id: 2,
-    name: 'Felix Premium Hoodie',
+    name: 'Vice City Neon Hoodie',
     kategorie: 'klamotten',
-    preis: 59.99,
+    preis: 69.99,
     altPreis: null,
     emoji: '🧥',
-    bg: 'bg-schwarz',
-    beschreibung: '400g Premium Fleece, Oversized Fit. Das Kultpiece der Kollektion.',
-    badge: '🔥 BESTSELLER',
+    bg: 'bg-purple',
+    beschreibung: '400g Premium Fleece, Glow-in-the-Dark Neon-Print, limitiert auf 500 Stück.',
+    badge: '🔥 TOP PICK',
     badgeTyp: 'sale',
   },
   {
     id: 3,
-    name: 'Felix Snapback Cap',
+    name: 'Vice City Snapback Cap',
     kategorie: 'accessoires',
-    preis: 24.99,
-    altPreis: 32.99,
+    preis: 27.99,
+    altPreis: 34.99,
     emoji: '🧢',
-    bg: 'bg-blau',
-    beschreibung: 'Verstellbare Snapback, gestickte Logo-Schrift, one size fits all.',
+    bg: 'bg-cyan',
+    beschreibung: 'Verstellbare Snapback mit gesticktem GTA VI Logo, one size fits all.',
     badge: 'SALE',
     badgeTyp: 'sale',
   },
   {
     id: 4,
-    name: 'Felix Tote Bag',
+    name: 'GTA VI Tote Bag',
     kategorie: 'accessoires',
-    preis: 19.99,
+    preis: 22.99,
     altPreis: null,
     emoji: '👜',
-    bg: 'bg-gruen',
-    beschreibung: 'Heavy-duty Canvas, 10L Volumen, extra verstärkte Henkel. Perfekt für jeden Tag.',
+    bg: 'bg-dark',
+    beschreibung: 'Heavy-duty Canvas, 12L Volumen, Vice City Map Print – dein täglicher Begleiter.',
     badge: 'NEU',
     badgeTyp: 'neu',
   },
   {
     id: 5,
-    name: 'Felix Kaffeetasse',
+    name: 'Vice City Coffee Mug',
     kategorie: 'lifestyle',
-    preis: 16.99,
+    preis: 18.99,
     altPreis: null,
     emoji: '☕',
-    bg: 'bg-rot',
-    beschreibung: '350ml Keramiktasse, spülmaschinenfest, mit dem ikonischen Felix-Logo.',
+    bg: 'bg-orange',
+    beschreibung: '350ml Keramiktasse, spülmaschinenfest, mit Vice City Skyline-Artwork.',
     badge: null,
     badgeTyp: null,
   },
   {
     id: 6,
-    name: 'Felix Sticker-Pack',
+    name: 'GTA VI Sticker-Pack',
     kategorie: 'lifestyle',
-    preis: 8.99,
-    altPreis: 12.99,
+    preis: 9.99,
+    altPreis: 14.99,
     emoji: '🎨',
-    bg: 'bg-gold',
-    beschreibung: '12 hochwertige Vinyl-Sticker – wetterfest und UV-beständig.',
+    bg: 'bg-pink',
+    beschreibung: '15 hochwertige Vinyl-Sticker – wetterfest, UV-beständig, voller GTA VI Art.',
     badge: 'SALE',
     badgeTyp: 'sale',
   },
   {
     id: 7,
-    name: 'Felix Jogginghose',
+    name: 'GTA VI Jogginghose',
     kategorie: 'klamotten',
-    preis: 44.99,
+    preis: 49.99,
     altPreis: null,
     emoji: '👖',
-    bg: 'bg-schwarz',
-    beschreibung: 'Weicher Fleece, elastischer Bund, seitliche Taschen. Der perfekte Chill-Look.',
+    bg: 'bg-dark',
+    beschreibung: 'Weicher Fleece, elastischer Bund, seitliche Taschen – Vice City Comfort.',
     badge: 'NEU',
     badgeTyp: 'neu',
   },
   {
     id: 8,
-    name: 'Felix Poster Set (3x)',
+    name: 'Vice City Poster Set (3x)',
     kategorie: 'lifestyle',
-    preis: 22.99,
-    altPreis: 29.99,
+    preis: 24.99,
+    altPreis: 34.99,
     emoji: '🖼️',
-    bg: 'bg-lila',
-    beschreibung: '3 hochwertige A3-Poster im Set. Professionell gedruckt auf 200g Papier.',
+    bg: 'bg-purple',
+    beschreibung: '3 A3-Poster: Lucia, Vice City Skyline & Map. 200g Hochglanzpapier.',
     badge: 'SALE',
     badgeTyp: 'sale',
+  },
+  {
+    id: 9,
+    name: 'GTA VI Mousepad XXL',
+    kategorie: 'accessoires',
+    preis: 19.99,
+    altPreis: null,
+    emoji: '🖱️',
+    bg: 'bg-cyan',
+    beschreibung: '90x40cm Gaming Mousepad mit Vice City Neon Map – für echte Gamer.',
+    badge: 'NEU',
+    badgeTyp: 'neu',
+  },
+  {
+    id: 10,
+    name: 'Vice City Snapback Set',
+    kategorie: 'accessoires',
+    preis: 44.99,
+    altPreis: 59.99,
+    emoji: '🎩',
+    bg: 'bg-yellow',
+    beschreibung: 'Exklusives Set: Cap + Beanie im Vice City Colorway. Limitiert.',
+    badge: 'SALE',
+    badgeTyp: 'sale',
+  },
+  {
+    id: 11,
+    name: 'GTA VI Zip-Up Hoodie',
+    kategorie: 'klamotten',
+    preis: 79.99,
+    altPreis: null,
+    emoji: '🫶',
+    bg: 'bg-pink',
+    beschreibung: 'Premium Zip-Hoodie, doppellagig, mit sublimiertem Vice City Sunset Print.',
+    badge: 'NEU',
+    badgeTyp: 'neu',
+  },
+  {
+    id: 12,
+    name: 'Vice City Keychain',
+    kategorie: 'accessoires',
+    preis: 12.99,
+    altPreis: null,
+    emoji: '🔑',
+    bg: 'bg-orange',
+    beschreibung: 'Metall-Schlüsselanhänger mit GTA VI Logo, Emaille-Finish, Neon-Optik.',
+    badge: null,
+    badgeTyp: null,
   },
 ];
 
@@ -121,7 +169,7 @@ function renderProdukte(filter) {
     <div class="produkt-card" data-kategorie="${p.kategorie}">
       <div class="produkt-bild ${p.bg}">
         ${p.badge ? `<span class="badge-${p.badgeTyp}">${p.badge}</span>` : ''}
-        <span style="position:relative;z-index:1;filter:drop-shadow(0 0 20px rgba(168,85,247,0.5))">${p.emoji}</span>
+        <span style="position:relative;z-index:1;filter:drop-shadow(0 0 20px rgba(255,45,120,0.6))">${p.emoji}</span>
       </div>
       <div class="produkt-info">
         <div class="produkt-kategorie">${kategorieLabel(p.kategorie)}</div>
@@ -173,10 +221,9 @@ function addToCart(id) {
   }
 
   updateCartUI();
-  showToast(`✅ ${produkt.name} in den Warenkorb!`);
+  showToast(`✅ ${produkt.name} hinzugefügt!`);
 }
 
-// Für den Bestseller-Button im HTML
 window.addToCartById = addToCart;
 
 function removeFromCart(id) {
@@ -251,7 +298,6 @@ function showToast(msg) {
   setTimeout(() => toast.classList.remove('show'), 2800);
 }
 
-// Add to cart aus Produktkarten (global zugänglich für onclick)
 window.addToCart = addToCart;
 window.removeFromCart = removeFromCart;
 window.changeQty = changeQty;

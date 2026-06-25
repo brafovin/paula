@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FELIX MERCH – Offizieller Shop</title>
+  <title>GTA VI MERCH – Offizieller Fan-Shop</title>
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Space+Grotesk:wght@700;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Bebas+Neue&family=Orbitron:wght@700;900&display=swap" rel="stylesheet" />
 </head>
 <body>
 
@@ -14,13 +14,13 @@
   <header class="header">
     <div class="header-inner">
       <div class="logo">
-        <span class="logo-icon">⚡</span>
-        <span class="logo-text">FELIX<span class="logo-accent">MERCH</span></span>
+        <span class="logo-icon">VI</span>
+        <span class="logo-text">GTA<span class="logo-accent">MERCH</span></span>
       </div>
       <nav class="nav">
         <a href="#produkte">Produkte</a>
-        <a href="#bestseller">Bestseller</a>
-        <a href="#ueber-felix">Über Felix</a>
+        <a href="#featured">Featured</a>
+        <a href="#vice-city">Vice City</a>
       </nav>
       <button class="cart-btn" id="cartBtn">
         <span class="cart-icon">🛒</span>
@@ -32,20 +32,21 @@
   <!-- HERO -->
   <section class="hero">
     <div class="hero-bg"></div>
+    <div class="hero-scanlines"></div>
     <div class="hero-content">
-      <div class="hero-badge">✦ NEU 2024 KOLLEKTION</div>
-      <h1 class="hero-title">Das ultimative<br /><span class="hero-title-accent">Felix Merch</span></h1>
-      <p class="hero-subtitle">Sei dabei. Trag Felix. Leb den Vibe.</p>
+      <div class="hero-badge">★ GTA VI – VICE CITY COLLECTION 2025</div>
+      <h1 class="hero-title">Welcome to<br /><span class="hero-title-accent">Vice City</span></h1>
+      <p class="hero-subtitle">Offizielles Fan-Merch. Trage die Legende.</p>
       <div class="hero-buttons">
         <a href="#produkte" class="btn btn-primary">Jetzt shoppen</a>
-        <a href="#bestseller" class="btn btn-ghost">Bestseller ansehen</a>
+        <a href="#featured" class="btn btn-ghost">Top Picks</a>
       </div>
       <div class="hero-stats">
-        <div class="stat"><span class="stat-num">50K+</span><span class="stat-label">Bestellungen</span></div>
+        <div class="stat"><span class="stat-num">100K+</span><span class="stat-label">Fans</span></div>
         <div class="stat-divider"></div>
-        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Fanliebe</span></div>
+        <div class="stat"><span class="stat-num">Limited</span><span class="stat-label">Edition</span></div>
         <div class="stat-divider"></div>
-        <div class="stat"><span class="stat-num">⭐ 4.9</span><span class="stat-label">Bewertung</span></div>
+        <div class="stat"><span class="stat-num">⭐ 5.0</span><span class="stat-label">Rating</span></div>
       </div>
     </div>
     <div class="hero-image">
@@ -53,26 +54,27 @@
       <div class="hero-shirt">
         <div class="shirt-preview">
           <div class="shirt-body">
-            <div class="shirt-logo">⚡ FELIX</div>
+            <div class="shirt-vi">VI</div>
+            <div class="shirt-sub">VICE CITY</div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- BESTSELLER BANNER -->
+  <!-- TICKER -->
   <section class="ticker-wrap">
     <div class="ticker">
-      <span>⚡ FELIX MERCH &nbsp;·&nbsp; </span>
-      <span>KOSTENLOSER VERSAND AB 50€ &nbsp;·&nbsp; </span>
-      <span>NEUE KOLLEKTION 2024 &nbsp;·&nbsp; </span>
-      <span>OFFIZIELLER SHOP &nbsp;·&nbsp; </span>
-      <span>⚡ FELIX MERCH &nbsp;·&nbsp; </span>
-      <span>KOSTENLOSER VERSAND AB 50€ &nbsp;·&nbsp; </span>
-      <span>NEUE KOLLEKTION 2024 &nbsp;·&nbsp; </span>
-      <span>OFFIZIELLER SHOP &nbsp;·&nbsp; </span>
-      <span>⚡ FELIX MERCH &nbsp;·&nbsp; </span>
-      <span>KOSTENLOSER VERSAND AB 50€ &nbsp;·&nbsp; </span>
+      <span>★ GTA VI MERCH &nbsp;·&nbsp; </span>
+      <span>KOSTENLOSER VERSAND AB 60€ &nbsp;·&nbsp; </span>
+      <span>VICE CITY COLLECTION 2025 &nbsp;·&nbsp; </span>
+      <span>LIMITIERTE AUFLAGE &nbsp;·&nbsp; </span>
+      <span>★ GTA VI MERCH &nbsp;·&nbsp; </span>
+      <span>KOSTENLOSER VERSAND AB 60€ &nbsp;·&nbsp; </span>
+      <span>VICE CITY COLLECTION 2025 &nbsp;·&nbsp; </span>
+      <span>LIMITIERTE AUFLAGE &nbsp;·&nbsp; </span>
+      <span>★ GTA VI MERCH &nbsp;·&nbsp; </span>
+      <span>KOSTENLOSER VERSAND AB 60€ &nbsp;·&nbsp; </span>
     </div>
   </section>
 
@@ -80,8 +82,8 @@
   <section class="produkte-section" id="produkte">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-title">Alle Produkte</h2>
-        <p class="section-sub">Exklusives Merch direkt von Felix</p>
+        <h2 class="section-title">Shop the Collection</h2>
+        <p class="section-sub">Exklusives GTA VI Fan-Merch aus Vice City</p>
       </div>
       <div class="filter-tabs" id="filterTabs">
         <button class="filter-tab active" data-filter="alle">Alle</button>
@@ -90,34 +92,33 @@
         <button class="filter-tab" data-filter="lifestyle">Lifestyle</button>
       </div>
 
-      <!-- PRODUKTGITTER -->
       <div class="produkt-grid" id="produktGrid">
         <!-- Produkte werden per JS eingefügt -->
       </div>
     </div>
   </section>
 
-  <!-- BESTSELLER SECTION -->
-  <section class="bestseller-section" id="bestseller">
+  <!-- FEATURED SECTION -->
+  <section class="bestseller-section" id="featured">
     <div class="container">
       <div class="bestseller-banner">
         <div class="bestseller-text">
-          <div class="bestseller-badge">🔥 #1 BESTSELLER</div>
-          <h2>Das Classic Felix Hoodie</h2>
-          <p>Das meistgekaufte Stück aus der Kollektion. Premium-Qualität, maximaler Comfort, voller Felix-Vibe.</p>
+          <div class="bestseller-badge">🔥 #1 TOP PICK</div>
+          <h2>Vice City Neon Hoodie</h2>
+          <p>Das ikonischste Stück der Kollektion. Gefertigt aus Premium-Fleece mit glühendem Vice City Neon-Print auf der Rückseite.</p>
           <ul class="feature-list">
             <li>✅ 400g Premium Fleece</li>
-            <li>✅ Oversized Fit</li>
-            <li>✅ Unisex – für alle Größen</li>
-            <li>✅ Limitierte Auflage</li>
+            <li>✅ Glow-in-the-Dark Neon-Print</li>
+            <li>✅ Oversized Unisex Fit</li>
+            <li>✅ Limitierte Auflage – nur 500 Stück</li>
           </ul>
-          <button class="btn btn-primary" onclick="addToCartById(2)">In den Warenkorb – 59,99 €</button>
+          <button class="btn btn-primary" onclick="addToCartById(2)">In den Warenkorb – 69,99 €</button>
         </div>
         <div class="bestseller-img">
           <div class="hoodie-preview">
             <div class="hoodie-body">
-              <div class="hoodie-pocket">⚡</div>
-              <div class="hoodie-text">FELIX</div>
+              <div class="hoodie-neon">VICE</div>
+              <div class="hoodie-neon hoodie-neon2">CITY</div>
             </div>
           </div>
         </div>
@@ -125,25 +126,25 @@
     </div>
   </section>
 
-  <!-- ÜBER FELIX -->
-  <section class="ueber-section" id="ueber-felix">
+  <!-- VICE CITY SECTION -->
+  <section class="ueber-section" id="vice-city">
     <div class="container">
       <div class="ueber-grid">
         <div class="ueber-avatar">
           <div class="avatar-ring">
-            <div class="avatar-inner">F</div>
+            <div class="avatar-inner">VI</div>
           </div>
           <div class="avatar-glow"></div>
         </div>
         <div class="ueber-text">
-          <div class="section-badge">Wer ist Felix?</div>
-          <h2>Der echte Deal</h2>
-          <p>Felix ist mehr als ein Creator – er ist eine Bewegung. Sein Merch steht für Authentizität, Humor und Style. Jedes Stück wurde mit Leidenschaft designed und trägt den echten Felix-Spirit.</p>
-          <p>Von der Straße in dein Herz – dieses Merch ist für alle, die wissen, was wirklich zählt.</p>
+          <div class="section-badge">Die Welt von GTA VI</div>
+          <h2>Vice City lebt</h2>
+          <p>GTA VI bringt uns zurück nach Vice City – größer, schöner, gefährlicher als je zuvor. Fühle den Vibe der sonnigen Metropole mit unserem exklusiven Fan-Merch.</p>
+          <p>Jedes Stück wurde mit Liebe zum Detail designed und fängt die ikonische Ästhetik von GTA VI ein – vom Neon-Glam der Strände bis zum Chaos der Streets.</p>
           <div class="ueber-stats">
-            <div class="u-stat"><span>1M+</span> Follower</div>
-            <div class="u-stat"><span>200+</span> Videos</div>
-            <div class="u-stat"><span>5★</span> Merch-Rating</div>
+            <div class="u-stat"><span>2025</span> Release</div>
+            <div class="u-stat"><span>#1</span> Most Awaited</div>
+            <div class="u-stat"><span>∞</span> Hype</div>
           </div>
         </div>
       </div>
@@ -159,18 +160,18 @@
       <div class="reviews-grid">
         <div class="review-card">
           <div class="stars">⭐⭐⭐⭐⭐</div>
-          <p>"Das Hoodie ist absolut geil! Trage es jeden Tag. Felix hat wirklich verstanden, was die Community will."</p>
-          <div class="reviewer">— Max K., Berlin</div>
+          <p>"Das Vice City Hoodie ist absolute Qualität! Alle fragen wo ich das her hab. Der Neon-Print glüht wirklich im Dunkeln!"</p>
+          <div class="reviewer">— Kevin R., Berlin</div>
         </div>
         <div class="review-card">
           <div class="stars">⭐⭐⭐⭐⭐</div>
-          <p>"Super schnelle Lieferung und die Qualität ist top. Das T-Shirt fühlt sich so weich an. 100% Empfehlung!"</p>
-          <div class="reviewer">— Lisa M., München</div>
+          <p>"Schnelle Lieferung, Top-Qualität. Das Lucia T-Shirt ist mein absolutes Lieblingsteil. Trage ich zu jedem Anlass."</p>
+          <div class="reviewer">— Sara M., München</div>
         </div>
         <div class="review-card">
           <div class="stars">⭐⭐⭐⭐⭐</div>
-          <p>"Hab schon 3 Sachen bestellt und bin jedes Mal begeistert. Der Tote Bag ist mein täglicher Begleiter!"</p>
-          <div class="reviewer">— Jonas P., Hamburg</div>
+          <p>"Die Poster sind riesig und sehen mega aus! Mein Zimmer ist jetzt ein richtiger Gaming-Raum. GTA VI Fan 4 Life!"</p>
+          <div class="reviewer">— Tim P., Hamburg</div>
         </div>
       </div>
     </div>
@@ -181,13 +182,13 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <div class="logo"><span class="logo-icon">⚡</span><span class="logo-text">FELIX<span class="logo-accent">MERCH</span></span></div>
-          <p>Offizieller Merch-Shop.<br />Für echte Felix-Fans.</p>
+          <div class="logo"><span class="logo-icon">VI</span><span class="logo-text">GTA<span class="logo-accent">MERCH</span></span></div>
+          <p>Inoffizieller Fan-Shop.<br />Für echte GTA VI Enthusiasten.</p>
         </div>
         <div class="footer-links">
           <h4>Shop</h4>
           <a href="#produkte">Alle Produkte</a>
-          <a href="#bestseller">Bestseller</a>
+          <a href="#featured">Top Picks</a>
           <a href="#">Neue Arrivals</a>
         </div>
         <div class="footer-links">
@@ -197,14 +198,14 @@
           <a href="#">FAQ</a>
         </div>
         <div class="footer-links">
-          <h4>Folg Felix</h4>
+          <h4>Community</h4>
           <a href="#">📱 Instagram</a>
           <a href="#">🎥 YouTube</a>
-          <a href="#">🎵 TikTok</a>
+          <a href="#">💬 Discord</a>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2024 Felix Merch. Alle Rechte vorbehalten.</p>
+        <p>© 2025 GTA VI Merch – Inoffizieller Fan-Shop. Nicht mit Rockstar Games verbunden.</p>
         <p>Datenschutz · Impressum · AGB</p>
       </div>
     </div>
@@ -228,7 +229,7 @@
           <span>Gesamt:</span>
           <span id="cartTotal">0,00 €</span>
         </div>
-        <div class="cart-shipping">✅ Kostenloser Versand ab 50 €</div>
+        <div class="cart-shipping">✅ Kostenloser Versand ab 60 €</div>
         <button class="btn btn-primary btn-full">Zur Kasse →</button>
       </div>
     </div>

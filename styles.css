@@ -2,19 +2,19 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --bg: #0a0a0f;
-  --bg2: #12121a;
-  --bg3: #1a1a26;
-  --accent: #7c3aed;
-  --accent2: #a855f7;
-  --accent3: #c084fc;
-  --gold: #f59e0b;
-  --text: #f1f1f5;
-  --text2: #a0a0b8;
-  --border: rgba(255,255,255,0.08);
+  --bg: #080810;
+  --bg2: #0e0e1a;
+  --bg3: #14142a;
+  --neon-pink: #ff2d78;
+  --neon-cyan: #00e5ff;
+  --neon-orange: #ff6b00;
+  --neon-yellow: #ffe600;
+  --gold: #ff6b00;
+  --text: #f0f0fa;
+  --text2: #8888aa;
+  --border: rgba(255,255,255,0.07);
   --radius: 16px;
   --radius-sm: 10px;
-  --shadow: 0 20px 60px rgba(124, 58, 237, 0.2);
 }
 
 html { scroll-behavior: smooth; }
@@ -40,10 +40,10 @@ body {
   left: 0;
   right: 0;
   z-index: 100;
-  padding: 16px 0;
-  background: rgba(10,10,15,0.85);
+  padding: 14px 0;
+  background: rgba(8,8,16,0.9);
   backdrop-filter: blur(20px);
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid rgba(255,45,120,0.2);
 }
 
 .header-inner {
@@ -59,24 +59,30 @@ body {
 .logo {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   text-decoration: none;
 }
 
 .logo-icon {
-  font-size: 24px;
-  filter: drop-shadow(0 0 8px #a855f7);
+  font-family: 'Bebas Neue', cursive;
+  font-size: 26px;
+  color: var(--neon-pink);
+  text-shadow: 0 0 16px var(--neon-pink), 0 0 40px rgba(255,45,120,0.5);
+  letter-spacing: 2px;
 }
 
 .logo-text {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 22px;
-  font-weight: 900;
-  letter-spacing: -0.5px;
+  font-family: 'Bebas Neue', cursive;
+  font-size: 26px;
+  font-weight: 400;
+  letter-spacing: 3px;
   color: var(--text);
 }
 
-.logo-accent { color: var(--accent2); }
+.logo-accent {
+  color: var(--neon-cyan);
+  text-shadow: 0 0 12px var(--neon-cyan);
+}
 
 .nav {
   display: flex;
@@ -87,15 +93,17 @@ body {
   color: var(--text2);
   text-decoration: none;
   font-weight: 600;
-  font-size: 15px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
   transition: color 0.2s;
 }
 
-.nav a:hover { color: var(--accent3); }
+.nav a:hover { color: var(--neon-cyan); text-shadow: 0 0 8px var(--neon-cyan); }
 
 .cart-btn {
   position: relative;
-  background: var(--accent);
+  background: linear-gradient(135deg, var(--neon-pink), var(--neon-orange));
   border: none;
   border-radius: 50px;
   padding: 10px 20px;
@@ -106,13 +114,17 @@ body {
   font-size: 16px;
   color: white;
   font-weight: 700;
-  transition: transform 0.2s, background 0.2s;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 20px rgba(255,45,120,0.4);
 }
 
-.cart-btn:hover { background: var(--accent2); transform: scale(1.05); }
+.cart-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 30px rgba(255,45,120,0.6);
+}
 
 .cart-count {
-  background: var(--gold);
+  background: white;
   color: #000;
   border-radius: 50%;
   width: 22px;
@@ -138,11 +150,25 @@ body {
 
 .hero-bg {
   position: fixed;
-  top: -50%;
-  right: -20%;
-  width: 800px;
-  height: 800px;
-  background: radial-gradient(circle, rgba(124,58,237,0.15) 0%, transparent 70%);
+  top: -20%;
+  right: -10%;
+  width: 900px;
+  height: 900px;
+  background: radial-gradient(ellipse, rgba(255,45,120,0.08) 0%, rgba(0,229,255,0.05) 40%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-scanlines {
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(255,45,120,0.015) 2px,
+    rgba(255,45,120,0.015) 4px
+  );
   pointer-events: none;
   z-index: 0;
 }
@@ -151,42 +177,46 @@ body {
   position: relative;
   z-index: 1;
   flex: 1;
-  max-width: 580px;
+  max-width: 600px;
 }
 
 .hero-badge {
   display: inline-block;
-  background: rgba(124,58,237,0.2);
-  border: 1px solid rgba(168,85,247,0.4);
-  color: var(--accent3);
+  background: rgba(255,45,120,0.12);
+  border: 1px solid rgba(255,45,120,0.5);
+  color: var(--neon-pink);
   padding: 6px 16px;
-  border-radius: 50px;
-  font-size: 13px;
+  border-radius: 4px;
+  font-size: 12px;
   font-weight: 700;
-  letter-spacing: 1px;
-  margin-bottom: 24px;
+  letter-spacing: 2px;
+  margin-bottom: 28px;
+  text-transform: uppercase;
 }
 
 .hero-title {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: clamp(48px, 7vw, 88px);
-  font-weight: 900;
-  line-height: 1.0;
-  letter-spacing: -2px;
+  font-family: 'Bebas Neue', cursive;
+  font-size: clamp(64px, 9vw, 120px);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: 4px;
   margin-bottom: 20px;
 }
 
 .hero-title-accent {
-  background: linear-gradient(135deg, #a855f7, #7c3aed, #c084fc);
+  display: block;
+  background: linear-gradient(135deg, var(--neon-pink), var(--neon-cyan));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+  filter: drop-shadow(0 0 30px rgba(255,45,120,0.5));
 }
 
 .hero-subtitle {
-  font-size: 20px;
+  font-size: 18px;
   color: var(--text2);
   margin-bottom: 36px;
+  letter-spacing: 0.5px;
 }
 
 .hero-buttons {
@@ -197,10 +227,10 @@ body {
 }
 
 .btn {
-  padding: 14px 28px;
-  border-radius: 12px;
+  padding: 14px 32px;
+  border-radius: 4px;
   font-weight: 700;
-  font-size: 16px;
+  font-size: 15px;
   cursor: pointer;
   text-decoration: none;
   border: none;
@@ -208,29 +238,31 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  background: linear-gradient(135deg, var(--neon-pink), var(--neon-orange));
   color: white;
-  box-shadow: 0 8px 32px rgba(124,58,237,0.4);
+  box-shadow: 0 8px 32px rgba(255,45,120,0.4);
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 40px rgba(124,58,237,0.6);
+  box-shadow: 0 12px 40px rgba(255,45,120,0.6);
 }
 
 .btn-ghost {
   background: transparent;
-  color: var(--text);
-  border: 1.5px solid var(--border);
+  color: var(--neon-cyan);
+  border: 1.5px solid var(--neon-cyan);
+  box-shadow: 0 0 20px rgba(0,229,255,0.1);
 }
 
 .btn-ghost:hover {
-  border-color: var(--accent2);
-  color: var(--accent3);
-  background: rgba(124,58,237,0.1);
+  background: rgba(0,229,255,0.08);
+  box-shadow: 0 0 30px rgba(0,229,255,0.25);
 }
 
 .btn-full { width: 100%; justify-content: center; }
@@ -244,18 +276,19 @@ body {
 .stat { text-align: center; }
 .stat-num {
   display: block;
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 22px;
-  font-weight: 900;
-  color: var(--text);
+  font-family: 'Bebas Neue', cursive;
+  font-size: 26px;
+  letter-spacing: 2px;
+  color: var(--neon-yellow);
+  text-shadow: 0 0 16px rgba(255,230,0,0.5);
 }
 .stat-label {
-  font-size: 12px;
+  font-size: 11px;
   color: var(--text2);
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 2px;
 }
-.stat-divider { width: 1px; height: 40px; background: var(--border); }
+.stat-divider { width: 1px; height: 40px; background: rgba(255,45,120,0.3); }
 
 .hero-image {
   position: relative;
@@ -267,16 +300,16 @@ body {
 
 .hero-blob {
   position: absolute;
-  width: 400px;
-  height: 400px;
-  background: radial-gradient(circle, rgba(124,58,237,0.25), rgba(168,85,247,0.1), transparent 70%);
+  width: 440px;
+  height: 440px;
+  background: radial-gradient(circle, rgba(255,45,120,0.15), rgba(0,229,255,0.08), transparent 70%);
   border-radius: 50%;
   animation: pulse 4s ease-in-out infinite;
 }
 
 @keyframes pulse {
-  0%, 100% { transform: scale(1); opacity: 0.8; }
-  50% { transform: scale(1.1); opacity: 1; }
+  0%, 100% { transform: scale(1); opacity: 0.7; }
+  50% { transform: scale(1.08); opacity: 1; }
 }
 
 .shirt-preview {
@@ -287,60 +320,71 @@ body {
 
 @keyframes float {
   0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-16px); }
+  50% { transform: translateY(-18px); }
 }
 
 .shirt-body {
-  width: 240px;
-  height: 280px;
-  background: linear-gradient(145deg, #1e1e2e, #2a1a4e);
+  width: 260px;
+  height: 300px;
+  background: linear-gradient(145deg, #0a0a18, #160820);
   border-radius: 20px 20px 24px 24px;
-  border: 1px solid rgba(168,85,247,0.3);
+  border: 1px solid rgba(255,45,120,0.3);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 30px 80px rgba(124,58,237,0.3), inset 0 1px 0 rgba(255,255,255,0.1);
+  gap: 8px;
+  box-shadow: 0 0 60px rgba(255,45,120,0.2), 0 0 120px rgba(0,229,255,0.1), inset 0 1px 0 rgba(255,255,255,0.06);
   position: relative;
   overflow: hidden;
 }
 
-.shirt-body::before {
+.shirt-body::after {
   content: '';
   position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
-  background: repeating-linear-gradient(
-    -45deg,
-    transparent,
-    transparent 20px,
-    rgba(255,255,255,0.01) 20px,
-    rgba(255,255,255,0.01) 40px
-  );
+  bottom: 0; left: 0; right: 0;
+  height: 40%;
+  background: linear-gradient(to top, rgba(255,45,120,0.05), transparent);
 }
 
-.shirt-logo {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 28px;
-  font-weight: 900;
-  color: var(--accent3);
-  text-shadow: 0 0 30px rgba(168,85,247,0.8);
-  letter-spacing: -1px;
+.shirt-vi {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 96px;
+  letter-spacing: 6px;
+  color: var(--neon-pink);
+  text-shadow: 0 0 30px var(--neon-pink), 0 0 80px rgba(255,45,120,0.5);
+  line-height: 1;
+}
+
+.shirt-sub {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 18px;
+  letter-spacing: 8px;
+  color: var(--neon-cyan);
+  text-shadow: 0 0 16px var(--neon-cyan);
 }
 
 /* ===== TICKER ===== */
 .ticker-wrap {
-  background: linear-gradient(135deg, var(--accent), var(--accent2));
-  padding: 14px 0;
+  background: linear-gradient(90deg, var(--neon-pink), var(--neon-orange), var(--neon-pink));
+  background-size: 200% 100%;
+  animation: gradientShift 4s linear infinite;
+  padding: 12px 0;
   overflow: hidden;
   white-space: nowrap;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 200% 0%; }
 }
 
 .ticker {
   display: inline-block;
   animation: ticker 20s linear infinite;
-  font-weight: 700;
-  font-size: 14px;
-  letter-spacing: 1px;
+  font-family: 'Bebas Neue', cursive;
+  font-size: 16px;
+  letter-spacing: 3px;
   color: white;
 }
 
@@ -360,28 +404,29 @@ body {
 }
 
 .section-title {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: clamp(32px, 5vw, 52px);
-  font-weight: 900;
-  letter-spacing: -1px;
+  font-family: 'Bebas Neue', cursive;
+  font-size: clamp(40px, 6vw, 72px);
+  font-weight: 400;
+  letter-spacing: 4px;
   margin-bottom: 12px;
 }
 
 .section-sub {
   color: var(--text2);
-  font-size: 18px;
+  font-size: 16px;
+  letter-spacing: 0.5px;
 }
 
 .section-badge {
   display: inline-block;
-  background: rgba(124,58,237,0.2);
-  border: 1px solid rgba(168,85,247,0.4);
-  color: var(--accent3);
+  background: rgba(0,229,255,0.1);
+  border: 1px solid rgba(0,229,255,0.4);
+  color: var(--neon-cyan);
   padding: 4px 14px;
-  border-radius: 50px;
-  font-size: 12px;
+  border-radius: 4px;
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 1px;
+  letter-spacing: 2px;
   margin-bottom: 16px;
   text-transform: uppercase;
 }
@@ -396,22 +441,30 @@ body {
 }
 
 .filter-tab {
-  padding: 10px 24px;
-  border-radius: 50px;
-  border: 1.5px solid var(--border);
+  padding: 10px 28px;
+  border-radius: 4px;
+  border: 1.5px solid rgba(255,255,255,0.1);
   background: transparent;
   color: var(--text2);
-  font-weight: 600;
-  font-size: 14px;
+  font-weight: 700;
+  font-size: 13px;
   cursor: pointer;
   transition: all 0.2s;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
 }
 
-.filter-tab:hover { border-color: var(--accent2); color: var(--accent3); }
+.filter-tab:hover {
+  border-color: var(--neon-cyan);
+  color: var(--neon-cyan);
+  box-shadow: 0 0 16px rgba(0,229,255,0.15);
+}
+
 .filter-tab.active {
-  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  background: linear-gradient(135deg, var(--neon-pink), var(--neon-orange));
   border-color: transparent;
   color: white;
+  box-shadow: 0 4px 20px rgba(255,45,120,0.4);
 }
 
 /* PRODUKT GRID */
@@ -432,8 +485,8 @@ body {
 
 .produkt-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 24px 60px rgba(124,58,237,0.2);
-  border-color: rgba(168,85,247,0.3);
+  box-shadow: 0 20px 60px rgba(255,45,120,0.15), 0 0 0 1px rgba(255,45,120,0.2);
+  border-color: rgba(255,45,120,0.25);
 }
 
 .produkt-bild {
@@ -450,7 +503,7 @@ body {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, transparent 60%, var(--bg2));
+  background: linear-gradient(to bottom, transparent 50%, var(--bg2));
 }
 
 .produkt-info {
@@ -458,27 +511,27 @@ body {
 }
 
 .produkt-kategorie {
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 700;
-  letter-spacing: 1.5px;
+  letter-spacing: 2px;
   text-transform: uppercase;
-  color: var(--accent3);
+  color: var(--neon-cyan);
   margin-bottom: 8px;
 }
 
 .produkt-name {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 18px;
-  font-weight: 700;
+  font-family: 'Bebas Neue', cursive;
+  font-size: 22px;
+  letter-spacing: 2px;
   margin-bottom: 8px;
-  line-height: 1.3;
+  line-height: 1.2;
 }
 
 .produkt-beschreibung {
   font-size: 13px;
   color: var(--text2);
   margin-bottom: 16px;
-  line-height: 1.5;
+  line-height: 1.6;
 }
 
 .produkt-footer {
@@ -488,65 +541,73 @@ body {
 }
 
 .produkt-preis {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 22px;
-  font-weight: 900;
+  font-family: 'Bebas Neue', cursive;
+  font-size: 26px;
+  letter-spacing: 1px;
   color: var(--text);
 }
 
 .produkt-preis .alt-preis {
-  font-size: 14px;
+  font-size: 15px;
   color: var(--text2);
   text-decoration: line-through;
   margin-left: 8px;
+  font-family: 'Inter', sans-serif;
   font-weight: 400;
 }
 
 .add-btn {
-  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  background: linear-gradient(135deg, var(--neon-pink), var(--neon-orange));
   border: none;
-  border-radius: 10px;
+  border-radius: 4px;
   padding: 10px 16px;
   color: white;
   font-weight: 700;
   cursor: pointer;
-  font-size: 14px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
   transition: all 0.2s;
+  box-shadow: 0 4px 16px rgba(255,45,120,0.3);
 }
 
 .add-btn:hover {
   transform: scale(1.05);
-  box-shadow: 0 6px 20px rgba(124,58,237,0.4);
+  box-shadow: 0 6px 24px rgba(255,45,120,0.5);
 }
 
 .badge-neu {
   position: absolute;
   top: 12px;
   left: 12px;
-  background: var(--gold);
+  background: var(--neon-cyan);
   color: #000;
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 900;
   padding: 3px 10px;
-  border-radius: 50px;
+  border-radius: 2px;
   z-index: 2;
-  letter-spacing: 0.5px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
 }
 
 .badge-sale {
   position: absolute;
   top: 12px;
   left: 12px;
-  background: #ef4444;
+  background: var(--neon-pink);
   color: white;
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 900;
   padding: 3px 10px;
-  border-radius: 50px;
+  border-radius: 2px;
   z-index: 2;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  box-shadow: 0 0 16px rgba(255,45,120,0.5);
 }
 
-/* ===== BESTSELLER SECTION ===== */
+/* ===== FEATURED SECTION ===== */
 .bestseller-section {
   padding: 100px 0;
   background: var(--bg2);
@@ -557,8 +618,8 @@ body {
   grid-template-columns: 1fr 1fr;
   gap: 60px;
   align-items: center;
-  background: linear-gradient(135deg, var(--bg3), rgba(124,58,237,0.1));
-  border: 1px solid rgba(168,85,247,0.2);
+  background: linear-gradient(135deg, #0e0a1e, rgba(255,45,120,0.06));
+  border: 1px solid rgba(255,45,120,0.2);
   border-radius: 24px;
   padding: 60px;
   overflow: hidden;
@@ -570,30 +631,39 @@ body {
   position: absolute;
   top: -100px; right: -100px;
   width: 400px; height: 400px;
-  background: radial-gradient(circle, rgba(124,58,237,0.2), transparent 70%);
+  background: radial-gradient(circle, rgba(255,45,120,0.12), transparent 70%);
+  pointer-events: none;
+}
+
+.bestseller-banner::after {
+  content: '';
+  position: absolute;
+  bottom: -60px; left: -60px;
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, rgba(0,229,255,0.08), transparent 70%);
   pointer-events: none;
 }
 
 .bestseller-badge {
   display: inline-block;
-  background: rgba(245,158,11,0.15);
-  border: 1px solid rgba(245,158,11,0.4);
-  color: var(--gold);
+  background: rgba(255,107,0,0.15);
+  border: 1px solid rgba(255,107,0,0.5);
+  color: var(--neon-orange);
   padding: 6px 16px;
-  border-radius: 50px;
-  font-size: 12px;
+  border-radius: 4px;
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 1px;
+  letter-spacing: 2px;
   margin-bottom: 16px;
+  text-transform: uppercase;
 }
 
 .bestseller-text h2 {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: clamp(28px, 4vw, 44px);
-  font-weight: 900;
-  letter-spacing: -1px;
+  font-family: 'Bebas Neue', cursive;
+  font-size: clamp(36px, 5vw, 56px);
+  letter-spacing: 4px;
   margin-bottom: 16px;
-  line-height: 1.1;
+  line-height: 1;
 }
 
 .bestseller-text p {
@@ -625,36 +695,36 @@ body {
 }
 
 .hoodie-body {
-  width: 220px;
-  height: 280px;
-  background: linear-gradient(145deg, #1a0a2e, #2d1060);
+  width: 240px;
+  height: 300px;
+  background: linear-gradient(145deg, #0d0018, #1a002e);
   border-radius: 28px 28px 20px 20px;
-  border: 1px solid rgba(168,85,247,0.4);
+  border: 1px solid rgba(255,45,120,0.35);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 16px;
-  box-shadow: 0 30px 80px rgba(124,58,237,0.4), inset 0 1px 0 rgba(255,255,255,0.1);
+  gap: 4px;
+  box-shadow: 0 0 60px rgba(255,45,120,0.25), 0 0 120px rgba(0,229,255,0.1), inset 0 1px 0 rgba(255,255,255,0.06);
   position: relative;
   overflow: hidden;
 }
 
-.hoodie-pocket {
-  font-size: 36px;
-  filter: drop-shadow(0 0 15px rgba(168,85,247,0.9));
+.hoodie-neon {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 64px;
+  letter-spacing: 8px;
+  color: var(--neon-pink);
+  text-shadow: 0 0 30px var(--neon-pink), 0 0 80px rgba(255,45,120,0.6);
+  line-height: 1;
 }
 
-.hoodie-text {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 32px;
-  font-weight: 900;
-  color: var(--accent3);
-  letter-spacing: 2px;
-  text-shadow: 0 0 30px rgba(168,85,247,0.8);
+.hoodie-neon2 {
+  color: var(--neon-cyan);
+  text-shadow: 0 0 30px var(--neon-cyan), 0 0 80px rgba(0,229,255,0.6);
 }
 
-/* ===== ÜBER FELIX ===== */
+/* ===== VICE CITY SECTION ===== */
 .ueber-section {
   padding: 100px 0;
 }
@@ -677,9 +747,9 @@ body {
   width: 200px;
   height: 200px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--accent), var(--accent2), #ec4899);
+  background: conic-gradient(var(--neon-pink), var(--neon-cyan), var(--neon-orange), var(--neon-pink));
   padding: 4px;
-  animation: spin-slow 8s linear infinite;
+  animation: spin-slow 6s linear infinite;
 }
 
 @keyframes spin-slow {
@@ -694,28 +764,27 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 80px;
-  font-weight: 900;
-  color: var(--accent2);
-  text-shadow: 0 0 40px rgba(168,85,247,0.8);
+  font-family: 'Bebas Neue', cursive;
+  font-size: 72px;
+  letter-spacing: 4px;
+  color: var(--neon-pink);
+  text-shadow: 0 0 40px var(--neon-pink);
 }
 
 .avatar-glow {
   position: absolute;
-  width: 220px;
-  height: 220px;
+  width: 240px;
+  height: 240px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(124,58,237,0.3), transparent 70%);
+  background: radial-gradient(circle, rgba(255,45,120,0.2), transparent 70%);
   pointer-events: none;
   animation: pulse 4s ease-in-out infinite;
 }
 
 .ueber-text h2 {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: clamp(28px, 4vw, 48px);
-  font-weight: 900;
-  letter-spacing: -1px;
+  font-family: 'Bebas Neue', cursive;
+  font-size: clamp(36px, 5vw, 60px);
+  letter-spacing: 4px;
   margin-bottom: 20px;
 }
 
@@ -734,17 +803,20 @@ body {
 }
 
 .u-stat {
-  font-size: 15px;
+  font-size: 14px;
   color: var(--text2);
   font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
 .u-stat span {
   display: block;
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 26px;
-  font-weight: 900;
-  color: var(--accent3);
+  font-family: 'Bebas Neue', cursive;
+  font-size: 30px;
+  letter-spacing: 2px;
+  color: var(--neon-cyan);
+  text-shadow: 0 0 16px var(--neon-cyan);
   margin-bottom: 4px;
 }
 
@@ -765,12 +837,16 @@ body {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 28px;
-  transition: transform 0.2s;
+  transition: transform 0.2s, border-color 0.2s;
 }
 
-.review-card:hover { transform: translateY(-4px); }
+.review-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0,229,255,0.2);
+  box-shadow: 0 12px 40px rgba(0,229,255,0.06);
+}
 
-.stars { font-size: 20px; margin-bottom: 16px; }
+.stars { font-size: 18px; margin-bottom: 16px; }
 
 .review-card p {
   color: var(--text2);
@@ -781,15 +857,16 @@ body {
 }
 
 .reviewer {
-  color: var(--text);
+  color: var(--neon-cyan);
   font-weight: 700;
-  font-size: 14px;
+  font-size: 13px;
+  letter-spacing: 0.5px;
 }
 
 /* ===== FOOTER ===== */
 .footer {
   padding: 80px 0 40px;
-  border-top: 1px solid var(--border);
+  border-top: 1px solid rgba(255,45,120,0.15);
 }
 
 .footer-grid {
@@ -800,10 +877,13 @@ body {
 }
 
 .footer-brand .logo { margin-bottom: 16px; }
-.footer-brand p { color: var(--text2); font-size: 14px; line-height: 1.7; }
+.footer-brand p { color: var(--text2); font-size: 13px; line-height: 1.7; }
 
 .footer-links h4 {
-  font-weight: 700;
+  font-family: 'Bebas Neue', cursive;
+  font-size: 16px;
+  letter-spacing: 2px;
+  font-weight: 400;
   margin-bottom: 20px;
   color: var(--text);
 }
@@ -812,12 +892,12 @@ body {
   display: block;
   color: var(--text2);
   text-decoration: none;
-  font-size: 14px;
+  font-size: 13px;
   margin-bottom: 12px;
   transition: color 0.2s;
 }
 
-.footer-links a:hover { color: var(--accent3); }
+.footer-links a:hover { color: var(--neon-cyan); }
 
 .footer-bottom {
   display: flex;
@@ -826,17 +906,17 @@ body {
   border-top: 1px solid var(--border);
   padding-top: 32px;
   color: var(--text2);
-  font-size: 13px;
+  font-size: 12px;
 }
 
 /* ===== WARENKORB ===== */
 .cart-overlay {
   position: fixed;
   inset: 0;
-  background: rgba(0,0,0,0.6);
+  background: rgba(0,0,0,0.7);
   z-index: 200;
   display: none;
-  backdrop-filter: blur(4px);
+  backdrop-filter: blur(6px);
 }
 
 .cart-overlay.open { display: flex; justify-content: flex-end; }
@@ -848,7 +928,7 @@ body {
   height: 100vh;
   display: flex;
   flex-direction: column;
-  border-left: 1px solid var(--border);
+  border-left: 1px solid rgba(255,45,120,0.2);
   animation: slideIn 0.3s ease;
 }
 
@@ -866,9 +946,10 @@ body {
 }
 
 .cart-header h3 {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 22px;
-  font-weight: 700;
+  font-family: 'Bebas Neue', cursive;
+  font-size: 24px;
+  letter-spacing: 3px;
+  color: var(--neon-pink);
 }
 
 .cart-close {
@@ -878,11 +959,11 @@ body {
   font-size: 20px;
   cursor: pointer;
   padding: 4px;
-  border-radius: 6px;
+  border-radius: 4px;
   transition: color 0.2s;
 }
 
-.cart-close:hover { color: var(--text); }
+.cart-close:hover { color: var(--neon-pink); }
 
 .cart-items {
   flex: 1;
@@ -909,8 +990,13 @@ body {
 .cart-item-emoji { font-size: 36px; min-width: 48px; text-align: center; }
 
 .cart-item-info { flex: 1; }
-.cart-item-name { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
-.cart-item-preis { color: var(--accent3); font-weight: 700; }
+.cart-item-name {
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 4px;
+  letter-spacing: 0.5px;
+}
+.cart-item-preis { color: var(--neon-pink); font-weight: 700; font-family: 'Bebas Neue', cursive; font-size: 18px; letter-spacing: 1px; }
 
 .cart-item-controls {
   display: flex;
@@ -922,17 +1008,17 @@ body {
   width: 28px; height: 28px;
   background: var(--bg3);
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: 4px;
   color: var(--text);
   cursor: pointer;
   font-size: 16px;
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.2s;
+  transition: all 0.2s;
 }
 
-.qty-btn:hover { background: var(--accent); }
+.qty-btn:hover { background: var(--neon-pink); border-color: var(--neon-pink); }
 .qty-num { font-weight: 700; min-width: 20px; text-align: center; }
 
 .cart-footer {
@@ -961,16 +1047,17 @@ body {
   left: 50%;
   transform: translateX(-50%) translateY(100px);
   background: var(--bg3);
-  border: 1px solid rgba(168,85,247,0.4);
+  border: 1px solid rgba(255,45,120,0.5);
   color: var(--text);
   padding: 14px 28px;
-  border-radius: 50px;
+  border-radius: 4px;
   font-weight: 700;
   font-size: 14px;
   z-index: 500;
   transition: transform 0.3s ease;
-  box-shadow: 0 16px 40px rgba(0,0,0,0.4);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.5), 0 0 30px rgba(255,45,120,0.2);
   white-space: nowrap;
+  letter-spacing: 0.5px;
 }
 
 .toast.show { transform: translateX(-50%) translateY(0); }
@@ -998,9 +1085,9 @@ body {
 }
 
 /* ===== PRODUKT FARBEN ===== */
-.bg-lila { background: linear-gradient(135deg, #1a0a2e, #2d1060); }
-.bg-schwarz { background: linear-gradient(135deg, #0f0f0f, #1a1a1a); }
-.bg-blau { background: linear-gradient(135deg, #0a1628, #0f2850); }
-.bg-gruen { background: linear-gradient(135deg, #0a1f0f, #0f3020); }
-.bg-rot { background: linear-gradient(135deg, #1f0a0a, #3d1010); }
-.bg-gold { background: linear-gradient(135deg, #1f1500, #2d2000); }
+.bg-pink    { background: linear-gradient(145deg, #1a0014, #2d0020); }
+.bg-cyan    { background: linear-gradient(145deg, #001a20, #00282e); }
+.bg-orange  { background: linear-gradient(145deg, #1a0c00, #2d1800); }
+.bg-purple  { background: linear-gradient(145deg, #0e0020, #1c0035); }
+.bg-dark    { background: linear-gradient(145deg, #0a0a12, #141420); }
+.bg-yellow  { background: linear-gradient(145deg, #1a1600, #2d2600); }
